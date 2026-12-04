@@ -3,7 +3,7 @@
 </p>
 
  <p align="center">
-  <img src="https://github.com/vampurrism/vampurrism/blob/5de7d909e5040509be96424fcdf832c6752a60b2/tumblr_a77a021977f721d747efb22033ef795f_36d6b8fd_75.webp" alt="Description" width="20">  ꒰ ᧔ෆ᧓ ꒱ ⠀ MIKA⠀ ✧ ⠀22 ⠀ ꒰ ᧔ෆ᧓ ꒱ <img src="https://github.com/vampurrism/vampurrism/blob/5de7d909e5040509be96424fcdf832c6752a60b2/tumblr_942dc6e8a2f9221809159215f535533f_3b58ace0_75.webp" alt="Description" width="20"> </p>
+  <img src="https://github.com/vampurrism/vampurrism/blob/5de7d909e5040509be96424fcdf832c6752a60b2/tumblr_a77a021977f721d747efb22033ef795f_36d6b8fd_75.webp" alt="Description" width="20">  ꒰ ᧔ෆ᧓ ꒱ ⠀ MIKA⠀ ✧ ⠀23 ⠀ ꒰ ᧔ෆ᧓ ꒱ <img src="https://github.com/vampurrism/vampurrism/blob/5de7d909e5040509be96424fcdf832c6752a60b2/tumblr_942dc6e8a2f9221809159215f535533f_3b58ace0_75.webp" alt="Description" width="20"> </p>
   <p align="center"> 『 They/Them ✦ Agender 』</p>
   
 <p align="center">
